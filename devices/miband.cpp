@@ -16,7 +16,7 @@ bool MiBand::parseData(const QString &uuid, const QByteArray &data)
     if (addExpose("steps"))
         emit deviceUpdated(this);
 
-    if (endpoint->properties().value("steps").toUInt() == steps)
+    if (endpoint->properties().contains("steps") && endpoint->properties().value("steps").toUInt() == steps)
         return false;
 
     endpoint->properties().insert("steps", steps);
