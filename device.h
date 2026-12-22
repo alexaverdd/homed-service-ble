@@ -39,6 +39,7 @@ public:
         AbstractDeviceObject(name.isEmpty() ? address : name), m_address(address), m_lastSeen(0), m_rssi(0), m_passive(false), m_exposeOptions(exposeOptions) {}
 
     virtual bool parseData(const QString &uuid, const QByteArray &data) = 0;
+    virtual quint16 availabilityTimeout(void) { return 3600; }
 
     inline QString type(void) { return m_type; }
     inline QString address(void) { return m_address; }
