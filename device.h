@@ -8,6 +8,7 @@
 
 #define SERVICE_UUID_BTHOME         "0000fcd2-0000-1000-8000-00805f9b34fb"
 #define SERVICE_UUID_MISCALE        "0000181d-0000-1000-8000-00805f9b34fb"
+#define SERVICE_UUID_MIBAND         "0000fee0-0000-1000-8000-00805f9b34fb"
 
 #include <QMetaEnum>
 #include "endpoint.h"
@@ -79,7 +80,8 @@ public:
     enum class DeviceType
     {
         bthome,
-        miscale
+        miscale,
+        miband
     };
 
     DeviceList(QSettings *config, QObject *parent);
