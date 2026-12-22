@@ -21,6 +21,7 @@ public:
     }
 
     bool parseData(const QString &uuid, const QByteArray &data) override;
+    quint16 availabilityTimeout(void) override { return 15; }
 
 };
 
